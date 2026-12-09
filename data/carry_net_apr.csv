@@ -1,0 +1,4 @@
+coin,window_start,window_end,recosted_on,net_apr_pct,cost_model,promotion_gate_pct,qualifies_on_own_expectation
+HYPE,2026-05-10,2026-07-08,2026-08-13,5.56,taker fees + 5 bps slippage per leg per side; 30-day hold,4.5,yes
+NEAR,2026-05-10,2026-07-08,2026-08-13,5.24,taker fees + 5 bps slippage per leg per side; 30-day hold,4.5,yes
+LDO,2026-05-10,2026-07-08,2026-08-13,3.94,taker fees + 5 bps slippage per leg per side; 30-day hold,4.5,no

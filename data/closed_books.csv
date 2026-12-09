@@ -1,0 +1,5 @@
+book,cohort,opened,closed,result,reason
+Directional confluence book,I (local run),,,indistinguishable from noise,no measurable edge
+Directional confluence book,II (production run),,,-33.60 USD net after removing the outage artifact,"+1.2% headline came from two positions held 131.6 hours through a daemon outage"
+Directional confluence book,III (auto-main-v3.1),2026-07-02,2026-07-08,-2.31% of NAV,"40% win rate against the 57.4% breakeven its exits required"
+Binance funding-arb,,,2026-07-06,never funded,the spread does not clear the fees
